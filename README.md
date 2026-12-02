@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129)
-[![rank](https://make.fun/badge/GitGPT-jpg/rubiks-solver-entry/rank.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129)
-[![reward](https://make.fun/badge/GitGPT-jpg/rubiks-solver-entry/reward.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/GitGPT-jpg/rubiks-solver-entry-2/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/GitGPT-jpg/rubiks-solver-entry-2/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
 
 # Rubik's Cube Solver
 
